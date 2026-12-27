@@ -16,7 +16,7 @@
 ## 🚀 About Me
 Android developer, AI tooling builder, and QA engineer with **13+ years of engineering depth**. Based in **Bangkok, Thailand** since 2018. I build and ship Android apps, Claude Code plugins, automation pipelines, and developer tooling — all as a solo operation under **SudarshanTechLabs**.
 
-**22+ Android apps live on Google Play. 4 Claude Code plugins in the registry. 540+ repositories across consumer products, AI tooling, QA systems, and release automation.** This portfolio covers both public work that can be reviewed directly and a substantial body of private production systems.
+**1 Android app live on Google Play and 21 in development. 4 Claude Code plugins in the registry. 540+ repositories across consumer products, AI tooling, QA systems, and release automation.** This portfolio covers both public work that can be reviewed directly and a substantial body of private production systems.
 
 ## 📚 Quick Navigation
 
@@ -47,7 +47,7 @@ These counts were verified on **December 27, 2026** using my live GitHub data (o
 If you only want the fast version:
 
 - **13+ years of engineering depth** — QA strategy, Android product development, AI tooling
-- **22+ Android apps live on Google Play** — same Clean Architecture, Hilt, StateFlow, Room pattern across the fleet
+- **22 Android apps: 1 live on Google Play, 21 in development** — same Clean Architecture, Hilt, StateFlow, Room pattern across the fleet
 - **4 Claude Code plugins** — DroidForge, PlayCraft, PrivacyPilot, KotlinSense — each built to solve a specific production failure
 - **540+ repositories** — 330 public (one is a fork), 210 private
 - **Solo operation** — architecture through production, no handoffs, no outsourcing

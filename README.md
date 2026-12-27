@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Location-Bangkok%2C%20Thailand-blue?style=flat-square">
   <img src="https://img.shields.io/badge/Experience-13%2B%20years-green?style=flat-square">
   <img src="https://img.shields.io/badge/Role-Android%20%C2%B7%20AI%20%C2%B7%20QA-orange?style=flat-square">
-  <img src="https://img.shields.io/badge/Portfolio-93%20Repos-important?style=flat-square">
+  <img src="https://img.shields.io/badge/Portfolio-540%2B%20Repos-important?style=flat-square">
 </div>
 
 ---
@@ -16,7 +16,7 @@
 ## 🚀 About Me
 Android developer, AI tooling builder, and QA engineer with **13+ years of engineering depth**. Based in **Bangkok, Thailand** since 2018. I build and ship Android apps, Claude Code plugins, automation pipelines, and developer tooling — all as a solo operation under **SudarshanTechLabs**.
 
-**22+ Android apps live on Google Play. 4 Claude Code plugins in the registry. 93 repositories across consumer products, AI tooling, QA systems, and release automation.** This portfolio covers both public work that can be reviewed directly and a substantial body of private production systems.
+**22+ Android apps live on Google Play. 4 Claude Code plugins in the registry. 540+ repositories across consumer products, AI tooling, QA systems, and release automation.** This portfolio covers both public work that can be reviewed directly and a substantial body of private production systems.
 
 ## 📚 Quick Navigation
 
@@ -32,16 +32,15 @@ Android developer, AI tooling builder, and QA engineer with **13+ years of engin
 
 ## ✅ Verified Repository Counts
 
-These counts were verified on **May 8, 2026** using my live GitHub data:
+These counts were verified on **December 27, 2026** using my live GitHub data (one public repository is a fork):
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Total%20Repos-93-blue?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Public-41-green?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Private-50-orange?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Non--Fork-93-6f42c1?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Total%20Repos-540%2B-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Public-330-green?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Private-210-orange?style=for-the-badge">
 </div>
 
-93 non-fork repositories across consumer Android apps, Claude Code plugins, AI tooling, QA systems, and release automation.
+540+ repositories across consumer Android apps, Claude Code plugins, AI tooling, QA systems, and release automation.
 
 ## 🎯 Recruiter Summary
 
@@ -50,18 +49,26 @@ If you only want the fast version:
 - **13+ years of engineering depth** — QA strategy, Android product development, AI tooling
 - **22+ Android apps live on Google Play** — same Clean Architecture, Hilt, StateFlow, Room pattern across the fleet
 - **4 Claude Code plugins** — DroidForge, PlayCraft, PrivacyPilot, KotlinSense — each built to solve a specific production failure
-- **93 verified repositories** — 41 public, 50+ private, zero forks
+- **540+ repositories** — 330 public (one is a fork), 210 private
 - **Solo operation** — architecture through production, no handoffs, no outsourcing
 
 ## 📊 Category Counts
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Public%20Flagship-13-1d7c63?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Public%20Privacy%20Policy-28-c4512d?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Private%20Android%20Products-25-22366f?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Private%20AI%20%2F%20QA%20Tools-22-7b4cb0?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Private%20Archived-3-6b645b?style=for-the-badge">
-</div>
+Public repositories by group, as listed on [portfolio.sudarshantechlabs.com](https://portfolio.sudarshantechlabs.com):
+
+| Group | Public repos |
+|---|---:|
+| AI agents, Claude Code plugins and developer tooling | 44 |
+| Developer tools for macOS, Android, iOS and Git | 52 |
+| QA, test automation and digital signage | 30 |
+| Cybersecurity and detection labs | 28 |
+| Android, mobile and desktop apps | 6 |
+| Web products, experiments and learning | 14 |
+| Tiny Chaos: playful interactive web toys | 23 |
+| Three.js scenes and terminal art | 70 |
+| Privacy policies for Android and iOS apps | 39 |
+| Repository catalogs | 23 |
+| **Total** | **329** |
 
 ## 💼 Professional Background
 
@@ -126,13 +133,13 @@ These are the repositories that explain my work fastest.
   <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/QuizCraftQA">QuizCraftQA</a></strong></td><td>ISTQB exam prep web app with adaptive quizzes.</td><td><strong>Why it matters:</strong> Connects QA domain knowledge to product building.</td></tr>
 </table>
 
-### Private Highlights
+### AI and QA Highlights
 <table>
-  <tr><td><strong>DevBrainOS</strong></td><td>Local-first codebase intelligence and multi-agent memory system.</td><td><strong>Why it matters:</strong> Shows deeper AI platform ambition and systems thinking.</td></tr>
-  <tr><td><strong>OrbiAgents</strong></td><td>Multi-agent AI orchestration platform.</td><td><strong>Why it matters:</strong> Shows coordination and orchestration thinking beyond single-use tools.</td></tr>
-  <tr><td><strong>AutoQALabs</strong></td><td>Automated QA testing lab and experimentation workspace.</td><td><strong>Why it matters:</strong> Directly ties my QA background to tooling and automation.</td></tr>
-  <tr><td><strong>ClaudeWrangler</strong></td><td>Claude AI workflow management and prompt orchestration.</td><td><strong>Why it matters:</strong> Shows operational understanding of AI-assisted work.</td></tr>
-  <tr><td><strong>RepoMind</strong></td><td>AI-powered repository analysis and codebase intelligence.</td><td><strong>Why it matters:</strong> Shows repository-scale analysis and engineering insight.</td></tr>
+  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/DevBrainOS">DevBrainOS</a></strong></td><td>Local-first codebase intelligence and multi-agent memory system.</td><td><strong>Why it matters:</strong> Shows deeper AI platform ambition and systems thinking.</td></tr>
+  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/OrbiAgents">OrbiAgents</a></strong></td><td>Multi-agent AI orchestration platform.</td><td><strong>Why it matters:</strong> Shows coordination and orchestration thinking beyond single-use tools.</td></tr>
+  <tr><td><strong>AutoQALabs</strong> (private)</td><td>Automated QA testing lab and experimentation workspace.</td><td><strong>Why it matters:</strong> Directly ties my QA background to tooling and automation.</td></tr>
+  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/ClaudeWrangler">ClaudeWrangler</a></strong></td><td>Claude AI workflow management and prompt orchestration.</td><td><strong>Why it matters:</strong> Shows operational understanding of AI-assisted work.</td></tr>
+  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/RepoMind">RepoMind</a></strong></td><td>AI-powered repository analysis and codebase intelligence.</td><td><strong>Why it matters:</strong> Shows repository-scale analysis and engineering insight.</td></tr>
 </table>
 
 ## 🔟 Top 10 Repositories
@@ -144,10 +151,10 @@ If I had to point someone to the fastest shortlist, it would be:
 3. **PlayCraft**: Release automation and Play Store operations.
 4. **PrivacyPilot**: Compliance tooling that solves a concrete pain point.
 5. **QuizCraftQA**: QA expertise turned into a learning product.
-6. **DevBrainOS**: Private AI platform with codebase intelligence ambition.
-7. **OrbiAgents**: Private multi-agent orchestration work.
+6. **DevBrainOS**: AI platform with codebase intelligence ambition.
+7. **OrbiAgents**: Multi-agent orchestration work.
 8. **AutoQALabs**: Private QA automation and experiment platform.
-9. **RepoMind**: Private repository intelligence and codebase analysis work.
+9. **RepoMind**: Repository intelligence and codebase analysis work.
 10. **FitQuick / FocusPulse / HabitForge**: Private Android product cluster showing active consumer app execution.
 
 ## 🔒 Private Work Highlights
@@ -162,26 +169,51 @@ The private side of my portfolio is not just “hidden repos.” It includes:
 
 ## 🗂️ Repository Catalog
 
-[SudarshanReposCatalog](https://github.com/SUDARSHANCHAUDHARI/SudarshanReposCatalog) is my private master directory for 18 category catalogs covering 337 repositories. It provides the owner view of the full repository hierarchy; public visitors can use the curated directory below.
+[SudarshanReposCatalog](https://github.com/SUDARSHANCHAUDHARI/SudarshanReposCatalog) is my public master directory: it links the category catalogs, and each catalog lists the repositories in that category and marks the private ones.
 
 ## 🌍 Full Repository Directory
+
+The complete, searchable list of all 329 public repositories I created is on [portfolio.sudarshantechlabs.com](https://portfolio.sudarshantechlabs.com). The tables below are a selection.
 
 ### Public Flagship Products, Tools, Demos, and Learning Repositories
 <table>
   <tr><td><strong>50-Projects-50-Days-main</strong></td><td>Hands-on front-end practice set showing consistency and learning-through-building.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/50-Projects-50-Days-main">GitHub</a></td></tr>
-  <tr><td><strong>CodingResources</strong></td><td>Curated technical learning material and reference collection.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/CodingResources">GitHub</a></td></tr>
   <tr><td><strong>DogSpeak</strong></td><td>Android app concept combining playful UX with product packaging.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/DogSpeak">GitHub</a></td></tr>
   <tr><td><strong>DroidForge</strong></td><td>Android developer automation plugin for signing, scaffolding, Gradle, and version workflow support.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/DroidForge">GitHub</a></td></tr>
   <tr><td><strong>FlyingBatAnimation</strong></td><td>Focused Android animation demo showing graphics-side experimentation.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/FlyingBatAnimation">GitHub</a></td></tr>
-  <tr><td><strong>github-portfolio</strong></td><td>Portfolio site repository used to present the broader repo ecosystem clearly.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/github-portfolio">GitHub</a></td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/website">website</a></strong></td><td>Portfolio and engineering platform — Next.js, TypeScript, Tailwind CSS. The live engineering archive at sudarshantechlabs.com.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/website">GitHub</a></td></tr>
+  <tr><td><strong>GithubPortfolio</strong></td><td>Portfolio site repository used to present the broader repo ecosystem clearly.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/GithubPortfolio">GitHub</a></td></tr>
+  <tr><td><strong>Website</strong></td><td>Portfolio and engineering platform — Next.js, TypeScript, Tailwind CSS. The live engineering archive at sudarshantechlabs.com.</td><td><a href="https://sudarshantechlabs.com">Live site</a></td></tr>
   <tr><td><strong>HundredsOfAppsIdeas</strong></td><td>Large product idea bank showing breadth of product thinking and ideation.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/HundredsOfAppsIdeas">GitHub</a></td></tr>
   <tr><td><strong>KotlinSense</strong></td><td>Kotlin developer tooling focused on diagnostics, imports, and navigation support.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/KotlinSense">GitHub</a></td></tr>
   <tr><td><strong>PlayCraft</strong></td><td>Google Play release automation covering listings, release notes, declarations, and publishing workflows.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/PlayCraft">GitHub</a></td></tr>
   <tr><td><strong>PrivacyPilot</strong></td><td>Compliance tooling for generating and deploying privacy policies with less manual work.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/PrivacyPilot">GitHub</a></td></tr>
   <tr><td><strong>QuizCraftQA</strong></td><td>ISTQB preparation product built around QA knowledge, adaptive study, and practical exam prep.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/QuizCraftQA">GitHub</a></td></tr>
-  <tr><td><strong>QuizCraftQA-AI</strong></td><td>AI backend that extends QuizCraftQA with generated study content.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/QuizCraftQA-AI">GitHub</a></td></tr>
-  <tr><td><strong>QuizCraftQA-NotebookLM</strong></td><td>Study workflow and prompt support for QA-focused learning sessions.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/QuizCraftQA-NotebookLM">GitHub</a></td></tr>
+  <tr><td><strong>QuizCraftQAAI</strong></td><td>AI backend that extends QuizCraftQA with generated study content.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/QuizCraftQAAI">GitHub</a></td></tr>
+  <tr><td><strong>QuizCraftQANotebookLM</strong></td><td>Study workflow and prompt support for QA-focused learning sessions.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/QuizCraftQANotebookLM">GitHub</a></td></tr>
+</table>
+
+### Public AI, QA, Automation, and Developer Tooling
+<table>
+  <tr><td><strong>AgentGrid</strong></td><td>Visual control-room prototype for AI agents — status cards, queue depth, latency signals, log inspection, and filter controls.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/AgentGrid">GitHub</a></td></tr>
+  <tr><td><strong>AppWhoosh</strong></td><td>Sound effects and app launch audio toolkit for Android.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/AppWhoosh">GitHub</a></td></tr>
+  <tr><td><strong>AutoStackAI</strong></td><td>Automated AI stack configuration and deployment.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/AutoStackAI">GitHub</a></td></tr>
+  <tr><td><strong>BarStripeLab</strong></td><td>Experimental lab for UI components and prototypes.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/BarStripeLab">GitHub</a></td></tr>
+  <tr><td><strong>ClaudeWrangler</strong></td><td>Claude AI workflow management and prompt orchestration.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/ClaudeWrangler">GitHub</a></td></tr>
+  <tr><td><strong>Consilience</strong></td><td>Interdisciplinary knowledge synthesis and learning app.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/Consilience">GitHub</a></td></tr>
+  <tr><td><strong>DevBrainOS</strong></td><td>Local-first codebase intelligence and multi-agent memory system.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/DevBrainOS">GitHub</a></td></tr>
+  <tr><td><strong>FlowScreen</strong></td><td>Reactive digital signage prototype — mode-based display behavior, venue-specific scene presets, browser-first interaction preview.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/FlowScreen">GitHub</a></td></tr>
+  <tr><td><strong>LanguageBridgeBot</strong></td><td>LINE translation bot supporting 35+ languages.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/LanguageBridgeBot">GitHub</a></td></tr>
+  <tr><td><strong>MakeStorage</strong></td><td>Storage management and file organization utility.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/MakeStorage">GitHub</a></td></tr>
+  <tr><td><strong>MCPRegistry</strong></td><td>Curated registry and discovery tool for MCP servers.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/MCPRegistry">GitHub</a></td></tr>
+  <tr><td><strong>MyMacMario</strong></td><td>macOS app with Mario-inspired UI and interactions.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/MyMacMario">GitHub</a></td></tr>
+  <tr><td><strong>OrbiAgents</strong></td><td>Multi-agent AI orchestration platform.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/OrbiAgents">GitHub</a></td></tr>
+  <tr><td><strong>PRSignal</strong></td><td>Hybrid PR review enforcement — GitHub webhook + Slack DM + Chrome extension overlay so reviewers never miss a PR assignment.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/PRSignal">GitHub</a></td></tr>
+  <tr><td><strong>RepoMind</strong></td><td>AI-powered repository analysis and codebase intelligence.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/RepoMind">GitHub</a></td></tr>
+  <tr><td><strong>SkillForge</strong></td><td>CLI tool for auditing and managing AI prompt skill files.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/SkillForge">GitHub</a></td></tr>
+  <tr><td><strong>StorySurface</strong></td><td>Interactive narrative interface prototype — mood-driven story presentation and scene staging.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/StorySurface">GitHub</a></td></tr>
+  <tr><td><strong>Synaptiq</strong></td><td>Production AI agent debugging, loop detection, and cost tracking.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/Synaptiq">GitHub</a></td></tr>
+  <tr><td><strong>TokenOPS</strong></td><td>API token management and operations tooling.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/TokenOPS">GitHub</a></td></tr>
+  <tr><td><strong>WebsiteMonitor</strong></td><td>Website monitoring tool.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/WebsiteMonitor">GitHub</a></td></tr>
 </table>
 
 ## 🔒 Private Repository Portfolio
@@ -190,55 +222,35 @@ These repositories are part of the portfolio, but they are not publicly accessib
 
 ### Private Android Apps, Bots, and Consumer Products
 <table>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/AppWhoosh">AppWhoosh</a></strong></td><td>Sound effects and app launch audio toolkit for Android.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/FitQuick">FitQuick</a></strong></td><td>Quick fitness tracking app for Android.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/FocusPulse">FocusPulse</a></strong></td><td>Deep work productivity app.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/GratitudeGlow">GratitudeGlow</a></strong></td><td>Daily gratitude journaling app.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/GravityWins">GravityWins</a></strong></td><td>Android app project.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/HabitForge">HabitForge</a></strong></td><td>Gamified habit tracker with RPG-style elements.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/HydraTrack">HydraTrack</a></strong></td><td>Smart hydration reminder app.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/LanguageBridgeBot">LanguageBridgeBot</a></strong></td><td>LINE translation bot supporting 35+ languages.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/LifeChronicle">LifeChronicle</a></strong></td><td>Personal life journaling and memory keeping app.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/MakeStorage">MakeStorage</a></strong></td><td>Storage management and file organization utility.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/ManifestMojo">ManifestMojo</a></strong></td><td>Manifestation and motivation app.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/MoodFlow">MoodFlow</a></strong></td><td>Mood tracking Android app.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/MyFamilyTracker">MyFamilyTracker</a></strong></td><td>Real-time family location tracking and sharing app.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/MyMacMario">MyMacMario</a></strong></td><td>macOS app with Mario-inspired UI and interactions.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/MyNotes">MyNotes</a></strong></td><td>Note-taking app.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/PocketDeskiesAndroid">PocketDeskiesAndroid</a></strong></td><td>Desktop companion widgets and quick-access tools for Android.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/PocketDeskiesMacOS">PocketDeskiesMacOS</a></strong></td><td>Desktop companion widgets and quick-access tools for macOS.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/RainLock">RainLock</a></strong></td><td>Smart touch blocking app for rainy conditions.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/RemindToDeleteApps">RemindToDeleteApps</a></strong></td><td>App uninstall reminder utility.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/RemindToDeleteMedia">RemindToDeleteMedia</a></strong></td><td>Media deletion reminder app.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/SleepSync">SleepSync</a></strong></td><td>Sleep cycle optimizer app.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/SoFarYetSoClose">SoFarYetSoClose</a></strong></td><td>Couples emotional connection app.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/SpendWise">SpendWise</a></strong></td><td>Personal finance tracker and budgeting app.</td><td>Private</td></tr>
+  <tr><td><strong>FitQuick</strong></td><td>Quick fitness tracking app for Android.</td><td>Private</td></tr>
+  <tr><td><strong>FocusPulse</strong></td><td>Deep work productivity app.</td><td>Private</td></tr>
+  <tr><td><strong>GratitudeGlow</strong></td><td>Daily gratitude journaling app.</td><td>Private</td></tr>
+  <tr><td><strong>GravityWins</strong></td><td>Android app project.</td><td>Private</td></tr>
+  <tr><td><strong>HabitForge</strong></td><td>Gamified habit tracker with RPG-style elements.</td><td>Private</td></tr>
+  <tr><td><strong>HydraTrack</strong></td><td>Smart hydration reminder app.</td><td>Private</td></tr>
+  <tr><td><strong>LifeChronicle</strong></td><td>Personal life journaling and memory keeping app.</td><td>Private</td></tr>
+  <tr><td><strong>ManifestMojo</strong></td><td>Manifestation and motivation app.</td><td>Private</td></tr>
+  <tr><td><strong>MoodFlow</strong></td><td>Mood tracking Android app.</td><td>Private</td></tr>
+  <tr><td><strong>MyFamilyTracker</strong></td><td>Real-time family location tracking and sharing app.</td><td>Private</td></tr>
+  <tr><td><strong>MyNotes</strong></td><td>Note-taking app.</td><td>Private</td></tr>
+  <tr><td><strong>PocketDeskiesAndroid</strong></td><td>Desktop companion widgets and quick-access tools for Android.</td><td>Private</td></tr>
+  <tr><td><strong>PocketDeskiesMacOS</strong></td><td>Desktop companion widgets and quick-access tools for macOS.</td><td>Private</td></tr>
+  <tr><td><strong>RainLock</strong></td><td>Smart touch blocking app for rainy conditions.</td><td>Private</td></tr>
+  <tr><td><strong>RemindToDeleteApps</strong></td><td>App uninstall reminder utility.</td><td>Private</td></tr>
+  <tr><td><strong>RemindToDeleteMedia</strong></td><td>Media deletion reminder app.</td><td>Private</td></tr>
+  <tr><td><strong>SleepSync</strong></td><td>Sleep cycle optimizer app.</td><td>Private</td></tr>
+  <tr><td><strong>SoFarYetSoClose</strong></td><td>Couples emotional connection app.</td><td>Private</td></tr>
+  <tr><td><strong>SpendWise</strong></td><td>Personal finance tracker and budgeting app.</td><td>Private</td></tr>
 </table>
 
 ### Private AI, QA, Automation, and Developer Tooling
 <table>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/AutoQALabs">AutoQALabs</a></strong></td><td>Automated QA testing lab and experimentation workspace.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/AutoStackAI">AutoStackAI</a></strong></td><td>Automated AI stack configuration and deployment.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/BarStripeLab">BarStripeLab</a></strong></td><td>Experimental lab for UI components and prototypes.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/ClaudeWrangler">ClaudeWrangler</a></strong></td><td>Claude AI workflow management and prompt orchestration.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/Consilience">Consilience</a></strong></td><td>Interdisciplinary knowledge synthesis and learning app.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/DevBrainOS">DevBrainOS</a></strong></td><td>Local-first codebase intelligence and multi-agent memory system.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/DreamWeave">DreamWeave</a></strong></td><td>Private dream journal — structured entry capture, pattern tagging, and optional Claude-powered insight generation. All data stays on-device.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/FacelessEngine">FacelessEngine</a></strong></td><td>Faceless content creation and automation engine.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/GitGetAppVault">GitGetAppVault</a></strong></td><td>KMP credential vault and release state manager — Kotlin Multiplatform shared module for signing configs, version state, and Play Store metadata across 22+ Android projects.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/MCPRegistry">MCPRegistry</a></strong></td><td>Curated registry and discovery tool for MCP servers.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/OrbiAgents">OrbiAgents</a></strong></td><td>Multi-agent AI orchestration platform.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/PushyUncommit">PushyUncommit</a></strong></td><td>Multi-repo git intelligence — scans 80+ repos for uncommitted changes, analyzes diffs, and generates structured atomic commit messages. Android companion included.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/RepoMind">RepoMind</a></strong></td><td>AI-powered repository analysis and codebase intelligence.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/SignageCheckAI">SignageCheckAI</a></strong></td><td>AI-powered signage and display content verification tool.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/SkillForge">SkillForge</a></strong></td><td>CLI tool for auditing and managing AI prompt skill files.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/Synaptiq">Synaptiq</a></strong></td><td>Production AI agent debugging, loop detection, and cost tracking.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/TokenOPS">TokenOPS</a></strong></td><td>API token management and operations tooling.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/website-monitor">website-monitor</a></strong></td><td>Website monitoring tool.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/PRSignal">PRSignal</a></strong></td><td>Hybrid PR review enforcement — GitHub webhook + Slack DM + Chrome extension overlay so reviewers never miss a PR assignment.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/AgentGrid">AgentGrid</a></strong></td><td>Visual control-room prototype for AI agents — status cards, queue depth, latency signals, log inspection, and filter controls.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/StorySurface">StorySurface</a></strong></td><td>Interactive narrative interface prototype — mood-driven story presentation and scene staging.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/FlowScreen">FlowScreen</a></strong></td><td>Reactive digital signage prototype — mode-based display behavior, venue-specific scene presets, browser-first interaction preview.</td><td>Private</td></tr>
+  <tr><td><strong>AutoQALabs</strong></td><td>Automated QA testing lab and experimentation workspace.</td><td>Private</td></tr>
+  <tr><td><strong>DreamWeave</strong></td><td>Private dream journal — structured entry capture, pattern tagging, and optional Claude-powered insight generation. All data stays on-device.</td><td>Private</td></tr>
+  <tr><td><strong>FacelessEngine</strong></td><td>Faceless content creation and automation engine.</td><td>Private</td></tr>
+  <tr><td><strong>GitGetAppVault</strong></td><td>KMP credential vault and release state manager — Kotlin Multiplatform shared module for signing configs, version state, and Play Store metadata across 22+ Android projects.</td><td>Private</td></tr>
+  <tr><td><strong>PushyUncommit</strong></td><td>Multi-repo git intelligence — scans 80+ repos for uncommitted changes, analyzes diffs, and generates structured atomic commit messages. Android companion included.</td><td>Private</td></tr>
+  <tr><td><strong>SignageCheckAI</strong></td><td>AI-powered signage and display content verification tool.</td><td>Private</td></tr>
 </table>
 
 ### Public Privacy Policy and Compliance Repositories
@@ -271,9 +283,9 @@ These repositories are part of the portfolio, but they are not publicly accessib
 
 ### Archived or Superseded Private Repositories
 <table>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/DroidForge-Old">DroidForge-Old</a></strong></td><td>Archived repository superseded by DroidForge.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/KotlinSense-old">KotlinSense-old</a></strong></td><td>Archived repository superseded by KotlinSense.</td><td>Private</td></tr>
-  <tr><td><strong><a href="https://github.com/SUDARSHANCHAUDHARI/PlayCraft-old">PlayCraft-old</a></strong></td><td>Archived repository superseded by PlayCraft.</td><td>Private</td></tr>
+  <tr><td><strong>DroidForge-Old</strong></td><td>Archived repository superseded by DroidForge.</td><td>Private</td></tr>
+  <tr><td><strong>KotlinSense-old</strong></td><td>Archived repository superseded by KotlinSense.</td><td>Private</td></tr>
+  <tr><td><strong>PlayCraft-old</strong></td><td>Archived repository superseded by PlayCraft.</td><td>Private</td></tr>
 </table>
 
 ## 🧭 What This Portfolio Shows

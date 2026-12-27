@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
   <title id="title">Sudarshan Chaudhari portfolio preview</title>
-  <desc id="desc">Red System-window social preview card: Senior Quality Engineer, test automation and AI systems builder, with 540+ repositories, 330 public and 210 private.</desc>
+  <desc id="desc">Red System-window social preview card: Senior Quality Engineer, test automation and AI systems builder, with 540+ repositories, 331 public and 209 private.</desc>
   <defs>
     <radialGradient id="bg" cx="85%" cy="0%" r="90%">
       <stop offset="0%" stop-color="#3a0d14" />
@@ -41,10 +41,10 @@
   <g>
     <rect x="820" y="130" width="260" height="330" rx="6" fill="#160509" stroke="#3a0d14" stroke-width="2" />
     <text x="848" y="176" font-family="'IBM Plex Mono', monospace" font-size="20" letter-spacing="3" fill="#ff2e4d">STATUS</text>
-    <text x="848" y="254" font-family="'Bricolage Grotesque', 'Avenir Next', sans-serif" font-size="64" font-weight="800" fill="#fff1f2">330</text>
+    <text x="848" y="254" font-family="'Bricolage Grotesque', 'Avenir Next', sans-serif" font-size="64" font-weight="800" fill="#fff1f2">331</text>
     <text x="848" y="290" font-family="'IBM Plex Mono', monospace" font-size="17" fill="#a8828a">public repositories</text>
     <line x1="848" y1="322" x2="1048" y2="322" stroke="#3a0d14" stroke-width="2" stroke-dasharray="6 6" />
-    <text x="848" y="394" font-family="'Bricolage Grotesque', 'Avenir Next', sans-serif" font-size="64" font-weight="800" fill="#fff1f2">210</text>
+    <text x="848" y="394" font-family="'Bricolage Grotesque', 'Avenir Next', sans-serif" font-size="64" font-weight="800" fill="#fff1f2">209</text>
     <text x="848" y="430" font-family="'IBM Plex Mono', monospace" font-size="17" fill="#a8828a">private repositories</text>
   </g>
 

@@ -36,8 +36,8 @@ These counts were verified on **December 27, 2026** using my live GitHub data (o
 
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20Repos-540%2B-blue?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Public-330-green?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Private-210-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Public-331-green?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Private-209-orange?style=for-the-badge">
 </div>
 
 540+ repositories across consumer Android apps, Claude Code plugins, AI tooling, QA systems, and release automation.
@@ -48,8 +48,8 @@ If you only want the fast version:
 
 - **13+ years of engineering depth** — QA strategy, Android product development, AI tooling
 - **22 Android apps: 1 live on Google Play, 21 in development** — same Clean Architecture, Hilt, StateFlow, Room pattern across the fleet
-- **4 Claude Code plugins** — DroidForge, PlayCraft, PrivacyPilot, KotlinSense — each built to solve a specific production failure
-- **540+ repositories** — 330 public (one is a fork), 210 private
+- **4 Claude Code plugins in the registry** — DroidForge, PlayCraft, PrivacyPilot, KotlinSense — each built to solve a specific production failure
+- **540+ repositories** — 331 public (one is a fork), 209 private
 - **Solo operation** — architecture through production, no handoffs, no outsourcing
 
 ## 📊 Category Counts
@@ -58,7 +58,7 @@ Public repositories by group, as listed on [portfolio.sudarshantechlabs.com](htt
 
 | Group | Public repos |
 |---|---:|
-| AI agents, Claude Code plugins and developer tooling | 44 |
+| AI agents, Claude Code plugins and developer tooling | 45 |
 | Developer tools for macOS, Android, iOS and Git | 52 |
 | QA, test automation and digital signage | 30 |
 | Cybersecurity and detection labs | 28 |
@@ -68,7 +68,7 @@ Public repositories by group, as listed on [portfolio.sudarshantechlabs.com](htt
 | Three.js scenes and terminal art | 70 |
 | Privacy policies for Android and iOS apps | 39 |
 | Repository catalogs | 23 |
-| **Total** | **329** |
+| **Total** | **330** |
 
 ## 💼 Professional Background
 
@@ -173,7 +173,7 @@ The private side of my portfolio is not just “hidden repos.” It includes:
 
 ## 🌍 Full Repository Directory
 
-The complete, searchable list of all 329 public repositories I created is on [portfolio.sudarshantechlabs.com](https://portfolio.sudarshantechlabs.com). The tables below are a selection.
+The complete, searchable list of all 330 public repositories I created is on [portfolio.sudarshantechlabs.com](https://portfolio.sudarshantechlabs.com). The tables below are a selection.
 
 ### Public Flagship Products, Tools, Demos, and Learning Repositories
 <table>
@@ -212,6 +212,7 @@ The complete, searchable list of all 329 public repositories I created is on [po
   <tr><td><strong>SkillForge</strong></td><td>CLI tool for auditing and managing AI prompt skill files.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/SkillForge">GitHub</a></td></tr>
   <tr><td><strong>StorySurface</strong></td><td>Interactive narrative interface prototype — mood-driven story presentation and scene staging.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/StorySurface">GitHub</a></td></tr>
   <tr><td><strong>Synaptiq</strong></td><td>Production AI agent debugging, loop detection, and cost tracking.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/Synaptiq">GitHub</a></td></tr>
+  <tr><td><strong>TestProof</strong></td><td>Claude Code plugin that builds Playwright and Jest suites and proves the tests catch real bugs.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/TestProof">GitHub</a></td></tr>
   <tr><td><strong>TokenOPS</strong></td><td>API token management and operations tooling.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/TokenOPS">GitHub</a></td></tr>
   <tr><td><strong>WebsiteMonitor</strong></td><td>Website monitoring tool.</td><td><a href="https://github.com/SUDARSHANCHAUDHARI/WebsiteMonitor">GitHub</a></td></tr>
 </table>

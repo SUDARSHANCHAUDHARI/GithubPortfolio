@@ -28,7 +28,8 @@ const revealObserver = new IntersectionObserver(
             }
         });
     },
-    { threshold: 0.18 }
+    // Groups can be taller than the screen, so reveal on first contact, not on a share of their height.
+    { rootMargin: "0px 0px -40px 0px" }
 );
 
 document.querySelectorAll(".reveal").forEach((element) => {

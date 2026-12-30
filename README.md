@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Location-Bangkok%2C%20Thailand-blue?style=flat-square">
   <img src="https://img.shields.io/badge/Experience-13%2B%20years-green?style=flat-square">
   <img src="https://img.shields.io/badge/Role-Android%20%C2%B7%20AI%20%C2%B7%20QA-orange?style=flat-square">
-  <img src="https://img.shields.io/badge/Portfolio-540%2B%20Repos-important?style=flat-square">
+  <img src="https://img.shields.io/badge/Portfolio-550%2B%20Repos-important?style=flat-square">
 </div>
 
 ---
@@ -16,7 +16,7 @@
 ## 🚀 About Me
 Android developer, AI tooling builder, and QA engineer with **13+ years of engineering depth**. Based in **Bangkok, Thailand** since 2018. I build and ship Android apps, Claude Code plugins, automation pipelines, and developer tooling — all as a solo operation under **SudarshanTechLabs**.
 
-**1 Android app live on Google Play and 21 in development. 4 Claude Code plugins in the registry. 540+ repositories across consumer products, AI tooling, QA systems, and release automation.** This portfolio covers both public work that can be reviewed directly and a substantial body of private production systems.
+**1 Android app live on Google Play and 21 in development. 4 Claude Code plugins in the registry. 550+ repositories across consumer products, AI tooling, QA systems, and release automation.** This portfolio covers both public work that can be reviewed directly and a substantial body of private production systems.
 
 ## 📚 Quick Navigation
 
@@ -32,15 +32,15 @@ Android developer, AI tooling builder, and QA engineer with **13+ years of engin
 
 ## ✅ Verified Repository Counts
 
-These counts were verified on **December 27, 2026** using my live GitHub data (one public repository is a fork):
+These counts were verified on **December 30, 2026** using my live GitHub data (one public repository is a fork):
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Total%20Repos-540%2B-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Total%20Repos-550%2B-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/Public-331-green?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Private-209-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Private-224-orange?style=for-the-badge">
 </div>
 
-540+ repositories across consumer Android apps, Claude Code plugins, AI tooling, QA systems, and release automation.
+550+ repositories across consumer Android apps, Claude Code plugins, AI tooling, QA systems, and release automation.
 
 ## 🎯 Recruiter Summary
 
@@ -49,7 +49,7 @@ If you only want the fast version:
 - **13+ years of engineering depth** — QA strategy, Android product development, AI tooling
 - **22 Android apps: 1 live on Google Play, 21 in development** — same Clean Architecture, Hilt, StateFlow, Room pattern across the fleet
 - **4 Claude Code plugins in the registry** — DroidForge, PlayCraft, PrivacyPilot, KotlinSense — each built to solve a specific production failure
-- **540+ repositories** — 331 public (one is a fork), 209 private
+- **550+ repositories** — 331 public (one is a fork), 224 private
 - **Solo operation** — architecture through production, no handoffs, no outsourcing
 
 ## 📊 Category Counts
